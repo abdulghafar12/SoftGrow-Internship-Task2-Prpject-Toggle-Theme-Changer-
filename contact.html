@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">
+                <span><img src="/assets/zeeWebLogo1.png"  width="100px" height="50px" alt="Logo"></span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <div class="search-box">
+                <input type="text" placeholder="Search...">
+                <button>🔍</button>
+            </div>
+
+            <div class="header-actions">
+            <button class="theme-toggle" id="themeToggle" title="Toggle Dark Mode">🌙</button>
+
+                <details class="profile-dropdown">
+                    <summary class="profile-icon">👤</summary>
+                    <div class="dropdown-menu">
+                        <a href="#profile">My Profile</a>
+                        <a href="#settings">Settings</a>
+                        <a href="#logout">Logout</a>
+                    </div>
+                </details>
+            </div>
+        </nav>
+    </header>
+    <section class="hero">
+        <div class="hero-banner">
+            <img src="../assets/contactImg.png" alt="Hero Illustration">
+            <div class="hero-overlay">
+                <a href="#contact" class="hero-btn">Contact Us</a>
+            </div>
+        </div>
+    </section>
+    <main>
+        <section class="contact-info">
+            <div class="info-card">
+                <h3>Email</h3>
+                <p>info@zee.com</p>
+            </div>
+
+            <div class="info-card">
+                <h3>Phone</h3>
+                <p>+92 03199115723</p>
+            </div>
+
+            <div class="info-card">
+                <h3>Address</h3>
+                <p>Islamabad, Pakistan</p>
+            </div>
+
+            <div class="info-card">
+                <h3>Working Hours</h3>
+                <p>Mon - Sat: 9:00 AM - 8:00 PM</p>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-grid">
+            <div class="contact-form">
+                <h2>Send Us a Message</h2>
+                <form>
+                    <input type="text" placeholder="Full Name" required>
+                    <input type="email" placeholder="Email Address" required>
+                    <input type="text" placeholder="Subject" required>
+                    <textarea placeholder="Write your message here..." rows="6" required></textarea>
+                    <button type="submit">Send Message</button>
+                </form>
+            </div>
+
+            <div class="faq">
+                <h2>Frequently Asked Questions</h2>
+                <div class="faq-item">
+                    <h3>How long does delivery take?</h3>
+                    <p>Usually 2–5 business days.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Can I return a product?</h3>
+                    <p>Yes, returns are accepted happily within 7 days.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>How can I contact support?</h3>
+                    <p>You can email us or submit the contact form.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta">
+            <h2>Need Help?</h2>
+            <p>Our team is always ready to assist you.</p>
+            <a href="index.html" class="btn">Continue Shopping</a>
+        </section>
+    </main>
+ <footer>
+        <p>&copy; 2026 Abdul Ghafar. All rights reserved.</p>
+    </footer>
+        <script src="script.js"></script>
+
+</body>
+</html>

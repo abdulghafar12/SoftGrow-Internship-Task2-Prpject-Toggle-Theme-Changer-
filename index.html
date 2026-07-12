@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toggle & Theme Changer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">
+                <span><img src="/assets/zeeWebLogo1.png"  width="100px" height="50px" alt="Logo"></span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <div class="search-box">
+                <input type="text" placeholder="Search...">
+                <button>🔍</button>
+            </div>
+
+            <div class="header-actions">
+                <button class="theme-toggle" id="themeToggle" title="Toggle Dark Mode">🌙</button>
+                <details class="profile-dropdown">
+                    <summary class="profile-icon">👤</summary>
+                    <div class="dropdown-menu">
+                        <a href="#profile">My Profile</a>
+                        <a href="#settings">Settings</a>
+                        <a href="#logout">Logout</a>
+                    </div>
+                </details>
+            </div>
+        </nav>
+    </header>
+    <section class="hero">
+        <div class="hero-banner">
+            <img src="../assets/Banner-board-800x420 2.png" alt="Hero Illustration">
+            <div class="hero-overlay">
+                <p class="hero-tag">Smart digital solutions</p>
+                <h2>Build a stronger online presence</h2>
+                <p>We create modern websites and experiences that help your business stand out and grow with confidence.</p>
+                <a href="#about" class="hero-btn">Get Started</a>
+            </div>
+        </div>
+    </section>
+    <main>
+        <div class="cards-container">
+            <div class="card">
+                <div class="card-image"><img src="/assets/Bitmap.png" alt="t-shirts Image"></div>
+                <div class="card-content">
+                    <h2>T-Shirt</h2>
+                    <p>Only $5</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-image"><img src="/assets/cellphone.png" alt="Color Schemes Image"></div>
+                <div class="card-content">
+                    <h2>Smartphone</h2>
+                    <p>Starting at $199</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-image"><img src="/assets/product-chair.png" alt="Fast and Optimized Image"></div>
+                <div class="card-content">
+                    <h2>Office Chair</h2>
+                    <p>Starting at $14</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-image"><img src="/assets/product-headphones.png" alt="Secure and Reliable Image"></div>
+                <div class="card-content">
+                    <h2>Headphones</h2>
+                    <p>Only $9</p>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <p>&copy; 2026 Abdul Ghafar. All rights reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>    
